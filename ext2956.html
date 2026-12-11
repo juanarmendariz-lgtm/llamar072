@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Llamar al 072 ext 2956</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; padding: 3rem 1rem; }
+    a.btn { display: block; max-width: 320px; margin: 1rem auto; padding: 1rem 2rem;
+            background: #0a84ff; color: #fff; border-radius: 8px;
+            text-decoration: none; font-size: 1.2rem; }
+    a.alt { background: #fff; color: #0a84ff; border: 2px solid #0a84ff; }
+  </style>
+</head>
+<body>
+  <h1>Llamar al 072</h1>
+  <p>Toca el botón para abrir tu aplicación de llamadas:</p>
+
+  <a class="btn" href="tel:072,2956">Llamar al 072 ext 2956</a>
+  <a class="btn alt" href="tel:072">Llamar solo al 072</a>
+
+  <script>
+    var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+                (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    if (!isIOS) {
+      setTimeout(function () { window.location.href = "tel:072,2956"; }, 300);
+    }
+  </script>
+</body>
+</html>
